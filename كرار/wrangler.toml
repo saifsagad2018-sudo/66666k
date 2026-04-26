@@ -1,0 +1,31 @@
+# ═══════════════════════════════════════════
+# كرار للعطور — Cloudflare Worker Configuration
+# ═══════════════════════════════════════════
+
+name = "karrar-perfumes"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# ═══════════ Environment Variables ═══════════
+# Set these via: wrangler secret put <NAME>
+# Or use the Cloudflare Dashboard > Workers > Settings > Variables
+
+# Required secrets (set via `wrangler secret put`):
+# - ADMIN_PASS    : كلمة مرور لوحة التحكم
+# - GH_TOKEN      : رمز الوصول الشخصي لـ GitHub (gist permissions)
+# - GIST_ID       : معرف الـ Gist لتخزين البيانات
+# - CLOUD_NAME    : اسم الحساب في Cloudinary
+# - UPLOAD_PRESET : الإعدادات المسبقة للرفع في Cloudinary
+
+# Optional:
+# - GIST_FILE     : اسم ملف الـ Gist (الافتراضي: saif.json)
+
+# ═══════════ Build Settings ═══════════
+[build]
+command = ""
+
+# ═══════════ Routes (optional) ═══════════
+# Uncomment and edit to bind to a custom domain:
+# [[routes]]
+# pattern = "karrar.example.com/*"
+# zone_name = "example.com"

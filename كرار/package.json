@@ -1,0 +1,23 @@
+{
+  "name": "karrar-perfumes",
+  "version": "2.0.0",
+  "description": "كرار للعطور — متجر إلكتروني للعطور المطابقة يعمل على Cloudflare Workers",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "login": "wrangler login"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "perfume-store",
+    "ecommerce",
+    "arabic"
+  ],
+  "author": "_444k",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
